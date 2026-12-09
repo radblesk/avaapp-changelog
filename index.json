@@ -1,16 +1,23 @@
 [
   {
     "version": "1.0",
+    "build": 16,
+    "file": "1.0-16.md",
+    "date": "09-12-2026",
+    "type": "beta"
+  },
+  {
+    "version": "1.0",
     "build": 15,
     "file": "1.0-15.md",
-    "date": "",
+    "date": "09-12-2026",
     "type": "beta"
   },
   {
     "version": "1.0",
     "build": 14,
     "file": "1.0-14.md",
-    "date": "",
+    "date": "08-12-2026",
     "type": "beta"
   },
   {
